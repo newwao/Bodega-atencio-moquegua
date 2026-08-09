@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bodega Atencio | Tradición y Calidad en Moquegua</title>
+  <meta name="description" content="Bodega Atencio, vinos, piscos y macerados artesanales de alta calidad en Moquegua, Perú. Descubre el auténtico sabor de nuestra tradición vitivinícola." />
+  <meta name="keywords" content="Vinos, Piscos, Macerados, Moquegua, Bodega Atencio, Perú, Vinos Artesanales" />
+  <meta property="og:title" content="Bodega Atencio | Vinos y Piscos" />
+  <meta property="og:description" content="Descubre el auténtico sabor de Moquegua con nuestros vinos y piscos artesanales." />
+  <meta property="og:type" content="website" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="container navbar-content">
+      <a href="#inicio" class="brand-logo">
+        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M8 22h8"/><path d="M7 10h10"/><path d="M12 15v7"/><path d="M12 15a5 5 0 0 0 5-5c0-2-.5-4-2-8H9c-1.5 4-2 6-2 8a5 5 0 0 0 5 5Z"/>
+        </svg>
+        <span>Bodega Atencio</span>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="#inicio" class="nav-link">Inicio</a></li>
+        <li><a href="#nosotros" class="nav-link">Nosotros</a></li>
+        <li><a href="#productos" class="nav-link">Productos</a></li>
+        <li><a href="#ofertas" class="nav-link">Ofertas</a></li>
+        <li><a href="#puntos" class="nav-link">Puntos de Venta</a></li>
+        <li><a href="#galeria" class="nav-link">Galería</a></li>
+        <li><a href="#contacto" class="nav-link">Contacto</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="btn-icon theme-toggle-btn" aria-label="Alternar modo oscuro">
+          <!-- Icon rendered dynamically via JS -->
+        </button>
+        <button class="mobile-toggle" id="mobileMenuBtn" aria-label="Abrir menú">
+          <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Menu Drawer -->
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#inicio" class="mobile-nav-link">Inicio</a>
+      <a href="#nosotros" class="mobile-nav-link">Nosotros</a>
+      <a href="#productos" class="mobile-nav-link">Productos</a>
+      <a href="#ofertas" class="mobile-nav-link">Ofertas</a>
+      <a href="#puntos" class="mobile-nav-link">Puntos de Venta</a>
+      <a href="#galeria" class="mobile-nav-link">Galería</a>
+      <a href="#contacto" class="mobile-nav-link">Contacto</a>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section id="inicio" class="hero">
+    <div class="hero-slider" id="heroSlider"></div>
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+      <div class="hero-badge">🍷</div>
+      <h1 class="hero-title">Bodega Atencio</h1>
+      <p class="hero-description">Tradición, calidad y el auténtico sabor de Moquegua.</p>
+
+      <div class="hero-actions">
+        <a href="#productos" class="btn-primary">Ver Productos</a>
+        <a href="#contacto" class="btn-outline">Contáctanos</a>
+      </div>
+    </div>
+
+    <div class="hero-dots" id="heroDots"></div>
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <section id="nosotros" class="py-section">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-image-wrapper">
+          <img src="assets/images/bodega_interior_1785434259411.jpg" alt="Interior Bodega Atencio" class="about-image" loading="lazy">
+          <div class="about-badge">
+            <span class="about-badge-number">+50</span>
+            <span style="font-size: 0.85rem; font-weight: 500;">Años de Tradición</span>
+          </div>
+        </div>
+
+        <div class="about-content">
+          <div style="font-weight: 600; color: var(--color-gold); text-transform: uppercase; margin-bottom: 0.5rem; letter-spacing: 1px;">
+            Nuestra Historia
+          </div>
+          <h3>Tradición Vitivinícola en Moquegua</h3>
+          <p>
+            En Bodega Atencio nos dedicamos a la elaboración artesanal de vinos, piscos y macerados de la más alta calidad. Ubicados en el fértil valle de Moquegua, combinamos técnicas tradicionales transmitidas por generaciones con rigurosos controles de calidad.
+          </p>
+          <p>
+            Nuestros viñedos gozan del clima idóneo para producir uvas de sabor y aroma excepcionales, convirtiendo a cada botella en una verdadera experiencia para el paladar.
+          </p>
+
+          <div class="features-list">
+            <div class="feature-item">
+              <span class="feature-icon">🍇</span>
+              <span>100% Artesanal</span>
+            </div>
+            <div class="feature-item">
+              <span class="feature-icon">🏅</span>
+              <span>Uvas Seleccionadas</span>
+            </div>
+            <div class="feature-item">
+              <span class="feature-icon">🏞️</span>
+              <span>Origen Moquegua</span>
+            </div>
+            <div class="feature-item">
+              <span class="feature-icon">✨</span>
+              <span>Calidad Garantizada</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCTS SECTION -->
+  <section id="productos" class="py-section bg-section-alt">
+    <div class="container">
+      <h2 class="section-title">Nuestros Productos</h2>
+      <p class="section-subtitle">
+        Descubre nuestra selección de vinos, piscos y licores elaborados con la mejor selección de uvas y frutas de Moquegua.
+      </p>
+
+      <div class="products-controls">
+        <div class="category-tabs" id="categoryTabs"></div>
+        <div class="search-wrapper">
+          <svg class="search-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/>
+          </svg>
+          <input type="text" id="productSearch" class="search-input" placeholder="Buscar productos...">
+        </div>
+      </div>
+
+      <div class="products-grid" id="productsGrid"></div>
+    </div>
+  </section>
+
+  <!-- OFFERS SECTION -->
+  <section id="ofertas" class="py-section offers-section">
+    <div class="container">
+      <h2 class="section-title">Ofertas Especiales</h2>
+      <p class="section-subtitle">
+        Aprovecha nuestros precios especiales y disfruta del mejor sabor de Moquegua.
+      </p>
+
+      <div class="offers-grid" id="offersGrid"></div>
+    </div>
+  </section>
+
+  <!-- POS SECTION -->
+  <section id="puntos" class="py-section">
+    <div class="container">
+      <h2 class="section-title">Puntos de Venta</h2>
+      <p class="section-subtitle">
+        Encuentra nuestros productos en nuestros locales propios. ¡Te esperamos para brindarte la mejor atención!
+      </p>
+
+      <div class="pos-grid" id="posGrid"></div>
+    </div>
+  </section>
+
+  <!-- LOCATION SECTION -->
+  <section id="ubicacion" class="py-section bg-section-alt">
+    <div class="container">
+      <h2 class="section-title">Nuestra Ubicación</h2>
+      <p class="section-subtitle">
+        Visítanos en nuestra bodega principal y disfruta de una degustación exclusiva.
+      </p>
+
+      <div class="map-container">
+        <iframe 
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3809.845422896677!2d-70.9388383!3d-17.1952865!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9144d5d9c2e0bb1b%3A0x6b4507b9a5c898c6!2sPlaza%20de%20Armas%20de%20Moquegua!5e0!3m2!1ses!2spe!4v1700000000000!5m2!1ses!2spe"
+          allowfullscreen="" 
+          loading="lazy" 
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS SECTION -->
+  <section class="py-section">
+    <div class="container">
+      <h2 class="section-title">Lo que dicen nuestros clientes</h2>
+      <p class="section-subtitle">
+        La satisfacción de quienes disfrutan nuestros licores es nuestra mayor garantía.
+      </p>
+
+      <div class="testimonials-grid" id="testimonialsGrid"></div>
+    </div>
+  </section>
+
+  <!-- GALLERY SECTION -->
+  <section id="galeria" class="py-section bg-section-alt">
+    <div class="container">
+      <h2 class="section-title">Nuestra Galería</h2>
+      <p class="section-subtitle">
+        Un vistazo a nuestra producción, viñedos y momentos especiales en Bodega Atencio.
+      </p>
+
+      <div class="gallery-grid" id="galleryGrid"></div>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section id="contacto" class="py-section">
+    <div class="container">
+      <h2 class="section-title">Contáctanos</h2>
+      <p class="section-subtitle">
+        ¿Tienes alguna consulta o pedido especial? Escríbenos y te responderemos a la brevedad.
+      </p>
+
+      <div class="contact-grid">
+        <div class="contact-info-card">
+          <h3>Información de Contacto</h3>
+          
+          <div class="contact-details">
+            <div class="contact-detail-item">
+              <div class="contact-icon-box">📍</div>
+              <div>
+                <strong style="display: block; color: var(--color-text-dark);">Dirección</strong>
+                <span style="color: var(--color-text-muted);">Av. Balta 123, Moquegua, Perú</span>
+              </div>
+            </div>
+
+            <div class="contact-detail-item">
+              <div class="contact-icon-box">📞</div>
+              <div>
+                <strong style="display: block; color: var(--color-text-dark);">Teléfono / WhatsApp</strong>
+                <span style="color: var(--color-text-muted);">+51 987 654 321</span>
+              </div>
+            </div>
+
+            <div class="contact-detail-item">
+              <div class="contact-icon-box">✉️</div>
+              <div>
+                <strong style="display: block; color: var(--color-text-dark);">Correo Electrónico</strong>
+                <span style="color: var(--color-text-muted);">contacto@bodegaatencio.com</span>
+              </div>
+            </div>
+
+            <div class="contact-detail-item">
+              <div class="contact-icon-box">⏰</div>
+              <div>
+                <strong style="display: block; color: var(--color-text-dark);">Horario de Atención</strong>
+                <span style="color: var(--color-text-muted);">Lunes a Sábado: 9:00 AM - 6:00 PM</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <form id="contactForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name" class="form-label">Nombre Completo *</label>
+                <input type="text" id="name" required class="form-input" placeholder="Ej. Juan Pérez">
+              </div>
+              <div class="form-group">
+                <label for="phone" class="form-label">Teléfono *</label>
+                <input type="tel" id="phone" required class="form-input" placeholder="Ej. 987 654 321">
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="email" class="form-label">Correo Electrónico *</label>
+              <input type="email" id="email" required class="form-input" placeholder="tucorreo@ejemplo.com">
+            </div>
+
+            <div class="form-group">
+              <label for="message" class="form-label">Mensaje *</label>
+              <textarea id="message" required class="form-textarea" placeholder="¿En qué podemos ayudarte?"></textarea>
+            </div>
+
+            <button type="submit" class="btn-primary" style="width: 100%; justify-content: center; padding: 1rem;">
+              Enviar Mensaje
+            </button>
+
+            <div id="contactAlert" class="alert-success" style="display: none;">
+              ¡Gracias por tu mensaje! Nos pondremos en contacto pronto.
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">
+            🍷 Bodega Atencio
+          </div>
+          <p class="footer-desc">
+            Tradición, pasión y la más fina selección de vinos y piscos artesanales de Moquegua.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="footer-title">Enlaces Rápidos</h4>
+          <ul class="footer-links">
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#nosotros">Nosotros</a></li>
+            <li><a href="#productos">Productos</a></li>
+            <li><a href="#ofertas">Ofertas</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-title">Contacto</h4>
+          <ul class="footer-links">
+            <li>Av. Balta 123, Moquegua</li>
+            <li>+51 987 654 321</li>
+            <li>contacto@bodegaatencio.com</li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-title">Síguenos</h4>
+          <div class="social-links">
+            <a href="https://www.facebook.com/atenciotapia" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Facebook">FB</a>
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Instagram">IG</a>
+            <a href="https://tiktok.com" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="TikTok">TK</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Bodega Atencio. Todos los derechos reservados. Moquegua, Perú.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- PRODUCT DETAIL MODAL -->
+  <div class="modal-backdrop" id="productModal">
+    <div class="modal-card">
+      <button class="modal-close" id="closeProductModal" aria-label="Cerrar modal">&times;</button>
+      <div style="display: flex; flex-direction: inherit; width: 100%;" id="productModalBody"></div>
+    </div>
+  </div>
+
+  <!-- LIGHTBOX MODAL -->
+  <div class="modal-backdrop" id="lightboxModal">
+    <div class="modal-card lightbox-card">
+      <button class="modal-close" id="closeLightbox" aria-label="Cerrar imagen">&times;</button>
+      <img id="lightboxImg" src="" alt="Vista ampliada">
+    </div>
+  </div>
+
+  <!-- FLOATING WHATSAPP -->
+  <a href="https://wa.me/51987654321?text=Hola%20Bodega%20Atencio,%20deseo%20realizar%20una%20consulta" target="_blank" rel="noopener noreferrer" class="floating-whatsapp" aria-label="Chat en WhatsApp">
+    <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/>
+    </svg>
+  </a>
+
+  <!-- SCROLL TO TOP BUTTON -->
+  <button class="scroll-top" id="scrollTopBtn" aria-label="Volver arriba">
+    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="m18 15-6-6-6 6"/>
+    </svg>
+  </button>
+
+  <!-- JavaScript Modules -->
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
