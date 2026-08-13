@@ -24,11 +24,10 @@ function initThemeToggle() {
   const toggleBtns = document.querySelectorAll('.theme-toggle-btn');
   const html = document.documentElement;
 
-  // Check saved theme or system preference
+  // Default theme is light unless 'dark' is explicitly saved in localStorage
   const savedTheme = localStorage.getItem('theme');
-  const prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
 
-  if (savedTheme === 'dark' || (!savedTheme && prefersDark)) {
+  if (savedTheme === 'dark') {
     html.classList.add('dark');
     updateThemeIcons(true);
   } else {

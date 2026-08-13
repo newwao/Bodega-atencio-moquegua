@@ -5,6 +5,7 @@ const BODEGA_DATA = {
   business: {
     name: "Bodega Atencio",
     logo: "🍷",
+    founded: 2002,
     phone: "+51 987 654 321",
     whatsapp: "51987654321",
     address: "Av. Balta 123, Moquegua, Perú",
@@ -32,7 +33,7 @@ const BODEGA_DATA = {
       category: "Vinos",
       description: "Vino dulce y afrutado de uva Borgoña.",
       price: 25.0,
-      image: "https://images.unsplash.com/photo-1584916201218-f4242ceb4809?w=500&auto=format&fit=crop&q=60",
+      image: "assets/images/vino borgoña.jpg",
       offer: false,
       tastingNotes: "Aromas intensos a frutos rojos, fresa y ciruela. En boca es dulce, suave y de final agradable.",
       pairing: "Ideal para acompañar postres, quesos suaves o disfrutar solo como aperitivo."
@@ -43,7 +44,7 @@ const BODEGA_DATA = {
       category: "Vinos",
       description: "Vino tinto seco, ideal para carnes.",
       price: 30.0,
-      image: "https://images.unsplash.com/photo-1506377247377-2a5b3b417ebb?w=500&auto=format&fit=crop&q=60",
+      image: "assets/images/vino tinto.jpg",
       offer: true,
       tastingNotes: "Notas a madera, especias y frutos negros. En boca tiene buen cuerpo y taninos equilibrados.",
       pairing: "Perfecto con carnes rojas a la parrilla, pastas con salsas fuertes y quesos maduros."
@@ -98,7 +99,7 @@ const BODEGA_DATA = {
       category: "Piscos",
       description: "Pisco aromático de uva Italia.",
       price: 55.0,
-      image: "https://images.unsplash.com/photo-1567696911980-2eed69a46042?w=500&auto=format&fit=crop&q=60",
+      image: "assets/images/botella.jpg",
       offer: false,
       tastingNotes: "Gran intensidad aromática, destacan notas a uva fresca, jazmín y frutas tropicales. En boca es sedoso.",
       pairing: "Excelente puro o en coctelería fina donde resalten sus aromas."
@@ -116,11 +117,11 @@ const BODEGA_DATA = {
     },
     {
       id: 9,
-      name: "Macerado de Café",
+      name: "Crema de Café",
       category: "Macerados",
       description: "Intenso sabor a café peruano en pisco.",
       price: 35.0,
-      image: "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=500&auto=format&fit=crop&q=60",
+      image: "assets/images/malquerida.jpg",
       offer: false,
       tastingNotes: "Aromas marcados a granos de café tostado, caramelo y chocolate. En boca es intenso y dulce.",
       pairing: "Perfecto para acompañar tiramisú, postres con chocolate o beberlo frío."

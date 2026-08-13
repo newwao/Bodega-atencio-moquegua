@@ -305,9 +305,14 @@ html.dark .navbar.scrolled .mobile-toggle {
   min-height: 600px;
   display: flex;
   align-items: center;
-  justify-content: center;
   overflow: hidden;
   background-color: #000;
+}
+
+.hero-container {
+  position: relative;
+  z-index: 3;
+  width: 100%;
 }
 
 .hero-slider {
@@ -334,25 +339,25 @@ html.dark .navbar.scrolled .mobile-toggle {
 .hero-overlay {
   position: absolute;
   inset: 0;
-  background: rgba(0, 0, 0, 0.65);
+  background: linear-gradient(90deg, rgba(0, 0, 0, 0.78) 0%, rgba(0, 0, 0, 0.45) 55%, rgba(0, 0, 0, 0.15) 100%);
   z-index: 2;
 }
 
 .hero-content {
   position: relative;
   z-index: 3;
-  text-align: center;
+  text-align: left;
   color: #FFFFFF;
-  max-width: 800px;
-  padding: 0 1.5rem;
-  margin-top: 3rem;
+  max-width: 650px;
+  padding: 0;
+  margin-top: 2rem;
 }
 
 .hero-badge {
   font-size: 3.5rem;
   color: var(--color-gold);
   margin-bottom: 1rem;
-  display: inline-block;
+  display: block;
 }
 
 .hero-title {
@@ -363,6 +368,7 @@ html.dark .navbar.scrolled .mobile-toggle {
   color: #FFFFFF;
   margin-bottom: 1.25rem;
   text-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+  text-align: left;
 }
 
 .hero-description {
@@ -370,12 +376,13 @@ html.dark .navbar.scrolled .mobile-toggle {
   font-weight: 300;
   color: rgba(255, 255, 255, 0.95);
   margin-bottom: 2.5rem;
+  text-align: left;
 }
 
 .hero-actions {
   display: flex;
   gap: 1rem;
-  justify-content: center;
+  justify-content: flex-start;
   flex-wrap: wrap;
 }
 
